@@ -1,2 +1,2 @@
-# Pangea2
+# Pangea
 Plataforma internacional de conexões 
